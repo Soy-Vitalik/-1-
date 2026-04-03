@@ -34,7 +34,7 @@ public class BigMonster extends Monster{
             int n = r.nextInt(2, 6);
             int[] a = new int[n];
             for (int i = 0; i < n; i++) {
-                a[i] = r.nextInt(1, 50);
+                a[i] = r.nextInt(1, difficultGame * 20);
             }
             char[] b = new char[n - 1];
             for (int i = 0; i < n - 1; i++) {
